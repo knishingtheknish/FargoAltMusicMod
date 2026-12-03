@@ -40,16 +40,16 @@ namespace knishfargomusic
             if (!overrideFtw && ModLoader.TryGetMod("FargowiltasMusic", out Mod musicMod))
             {
                 moddedMusicDict[MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Storia")] = new Tuple<string, string>(
-                    "UndyingMacula",
-                    "Ashrount - Undying Macula ~penumbra~"
+                    "TheChaplain2",
+                    "Limbus Company OST - The Chaplain Phase 2"
                 );
                 moddedMusicDict[MusicLoader.GetMusicSlot(musicMod, "Assets/Music/StoriaShort")] = new Tuple<string, string>(
-                    "UndyingMacula",
-                    "Ashrount - Undying Macula ~penumbra~"
+                    "TheChaplain2",
+                    "Limbus Company OST - The Chaplain Phase 2"
                 );
                 moddedMusicDict[MusicLoader.GetMusicSlot(musicMod, "Assets/Music/rePrologue")] = new Tuple<string, string>(
-                    "ErodingThePore",
-                    "Ashrount - eroding the \"pore\" (interlude)"
+                    "TheChaplain1",
+                    "Limbus Company OST - The Chaplain Phase 1"
                 );
             }
             else if (overrideFtw && ModLoader.TryGetMod("FargowiltasMusic", out Mod musicModA))
@@ -93,13 +93,13 @@ namespace knishfargomusic
                 );
                 TryMapMusic(
                     MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Laevateinn_P1"),
-                    "TheChaplain1",
-                    "Limbus Company OST - The Chaplain Phase 1"
+                    "Buffet1",
+                    "Limbus Company OST - Buffet Phase 1"
                 );
                 TryMapMusic(
                     MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Laevateinn_P2"),
-                    "TheChaplain2",
-                    "Limbus Company OST - The Chaplain Phase 2"
+                    "Buffet23",
+                    "Limbus Company OST - Buffet Phase 2 + 3"
                 );
                 TryMapMusic(
                     MusicLoader.GetMusicSlot(musicMod, "Assets/Music/LieflightNoCum"),
@@ -113,8 +113,8 @@ namespace knishfargomusic
                 );
                 TryMapMusic(
                     MusicLoader.GetMusicSlot(musicMod, "Assets/Music/SteelRed"),
-                    "ErodingThePore",
-                    "Ashrount - eroding the \"pore\" (interlude)"
+                    "TheChaplain1",
+                    "Limbus Company OST - The Chaplain Phase 1"
                 );
                 TryMapMusic(
                     MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Strawberry_Sparkly_Sunrise"),
