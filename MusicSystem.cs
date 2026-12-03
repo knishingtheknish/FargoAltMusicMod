@@ -260,7 +260,7 @@ namespace knishfargomusic
 
                 case MusicID.LunarBoss:
                     i = GetMusic("Music_38_WorldEndLoneliness");
-                    TerryMusicSystem.nowPlayingString = "D-D-Dice - World's end loneliness";
+                    TerryMusicSystem.nowPlayingString = "D-D-Dice - World's end loneliness (full ver.)";
                     break;
 
                 case MusicID.PirateInvasion:
@@ -300,7 +300,7 @@ namespace knishfargomusic
                     break;
 
                 case MusicID.Credits:
-                    i = GetMusic("WeightOfTheWorld");
+                    i = GetMusic("Music_89_WorldEndLonelinessSakuzyo");
                     TerryMusicSystem.nowPlayingString = "Nier Automata OST - Weight of The World/The End of YorHa";
                     break;
             }
