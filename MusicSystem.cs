@@ -259,8 +259,8 @@ namespace knishfargomusic
                     break;
 
                 case MusicID.LunarBoss:
-                    i = GetMusic("Music_38");
-                    TerryMusicSystem.nowPlayingString = "BlackY - Alea jacta est! (Long ver.)";
+                    i = GetMusic("Music_38_WorldEndLoneliness");
+                    TerryMusicSystem.nowPlayingString = "D-D-Dice - World's end loneliness";
                     break;
 
                 case MusicID.PirateInvasion:
