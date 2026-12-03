@@ -1,8 +1,19 @@
-Intended to be used with my music pack, and on masochist mode (mutant problems sorry)
+Intended to be used with my music pack.
 
 Consists of mainly Sakuzyo.
 
 is copyright free (hopefully)
+
+Version 0.1.9 patch notes:
+- Replaced Mutant's Main themes:
+Steel Red -> Limbus Company - The Chaplain Phase 1 (from eroding the "pore")
+Reprologue -> Limbus Company - The Chaplain Phase 1 (from eroding the "pore")
+Storia -> Limbus Company - The Chaplain Phase 2 (from Undying Macula ~penumbra~)
+
+- Replaced Abominationn's themes:
+Changed to Limbus Company OST - Buffet (from The Chaplain)
+
+
 
 git: https://github.com/knishingtheknish/FargoAltMusicMod
 forked from: https://github.com/terrynmuse/FargoAltMusicMod

@@ -1,8 +1,1 @@
-Intended to be used with my music pack, and on masochist mode (mutant problems sorry)
-
-Consists of mainly Sakuzyo.
-
-is copyright free (hopefully)
-
-git: https://github.com/knishingtheknish/FargoAltMusicMod
-forked from: https://github.com/terrynmuse/FargoAltMusicMod
+description.txt
