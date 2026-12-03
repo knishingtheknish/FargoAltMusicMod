@@ -26,7 +26,7 @@ namespace knishfargomusic
             if (Main.gameMenu)
                 return i;
             int old = i;
-            var config = MusicConfig.Instance;
+
             switch (i)
             {
                 case MusicID.TownDay:

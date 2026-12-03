@@ -13,10 +13,7 @@ namespace knishfargomusic
 
         public override void OnChanged()
         {
-            if (knishfargomusic.Instance != null)
-            {
-                knishfargomusic.Instance.overrideMutantTheme_GodIWantToDie();
-            }
+            knishfargomusic.Instance?.overrideMutantTheme_GodIWantToDie();
             base.OnChanged();
         }
 
