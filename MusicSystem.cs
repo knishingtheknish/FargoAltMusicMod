@@ -301,7 +301,7 @@ namespace knishfargomusic
 
                 case MusicID.Credits:
                     i = GetMusic("Music_89_WorldEndLonelinessSakuzyo");
-                    TerryMusicSystem.nowPlayingString = "Nier Automata OST - Weight of The World/The End of YorHa";
+                    TerryMusicSystem.nowPlayingString = "D-D-Dice, Sakuzyo - World's end loneliness [Sakuzyo Quintet Arrangement]";
                     break;
             }
             if (knishfargomusic.Instance.moddedMusicDict.ContainsKey(i))
