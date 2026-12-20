@@ -2,5 +2,5 @@ displayName = Knish's Music Pack for Fargo's Souls
 author = Knish
 version = 1.0.0
 side = Client
-weakReferences = FargowiltasSouls@1.7,FargowiltasMusic@0.1.7
+weakReferences = FargowiltasSouls@2.0,FargowiltasMusic@0.1.8
 homepage = https://github.com/knishingtheknish/FargoAltMusicMod
