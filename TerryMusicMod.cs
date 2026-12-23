@@ -102,7 +102,7 @@ namespace knishfargomusic
                     "Limbus Company OST - Buffet Phase 2 + 3"
                 );
                 TryMapMusic(
-                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/LieflightNoCum"),
+                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Lifelight"),
                     "EltnumTheme",
                     "UNI2 OST - Blood Drain -Again- (Eltnum Theme)"
                 );
@@ -132,9 +132,41 @@ namespace knishfargomusic
                     "UNI2 OST - Aruku Sugata Ha Yuri No Hana (Yuzuriha Theme)"
                 );
                 TryMapMusic(
-                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/ShiftingSands"),
+                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/CursedCoffin"),
                     "Labyrinthox",
                     "Paradigm: Reboot - LABYRINTHOX"
+                );
+                // stubs
+                // TODO: find where they are used in the Mod
+                TryMapMusic(
+                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Gigachad"),
+                    "Labyrinthox",
+                    "stub"
+                );
+                TryMapMusic(
+                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Stigma"),
+                    "Labyrinthox",
+                    "stub"
+                );
+                TryMapMusic(
+                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Nein"),
+                    "Labyrinthox",
+                    "stub"
+                );
+                TryMapMusic(
+                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/LexusCyanixs"),
+                    "Labyrinthox",
+                    "stub"
+                );
+                TryMapMusic(
+                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/TomMorello"),
+                    "Labyrinthox",
+                    "stub"
+                );
+                TryMapMusic(
+                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/SquirrelWorkshop"),
+                    "Labyrinthox",
+                    "stub"
                 );
                 /*TryMapMusic(
                     MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Storia"),
