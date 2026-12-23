@@ -136,37 +136,36 @@ namespace knishfargomusic
                     "TheQueensHeart",
                     "Sakuzyo - The Queen's Heart"
                 );
-                // stubs
-                // TODO: find where they are used in the Mod
                 TryMapMusic(
-                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Gigachad"),
+                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/SquirrelWorkshop"),
+                    "Alice",
+                    "Sakuzyo - Alice"
+                );
+                // stubs
+                TryMapMusic(
+                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Gigachad"), // probably unused?
                     "Labyrinthox",
                     "stub 1"
                 );
                 TryMapMusic(
-                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Stigma"),
+                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Stigma"), // unused
                     "Labyrinthox",
                     "stub 2"
                 );
                 TryMapMusic(
-                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Nein"),
+                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Nein"), // unused
                     "Labyrinthox",
                     "stub 3"
                 );
                 TryMapMusic(
-                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/LexusCyanixs"),
+                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/LexusCyanixs"), // probably unused?
                     "Labyrinthox",
                     "stub 4"
                 );
                 TryMapMusic(
-                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/TomMorello"),
+                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/TomMorello"), // probably unused?
                     "Labyrinthox",
                     "stub 5"
-                );
-                TryMapMusic(
-                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/SquirrelWorkshop"),
-                    "Labyrinthox",
-                    "stub 6"
                 );
             }
         }
