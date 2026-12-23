@@ -168,21 +168,6 @@ namespace knishfargomusic
                     "Labyrinthox",
                     "stub"
                 );
-                /*TryMapMusic(
-                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Storia"),
-                    "LostRequiem",
-                    "Ludicin - Lost Requiem"
-                );
-                TryMapMusic(
-                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/StoriaShort"),
-                    "LostRequiem",
-                    "Ludicin - Lost Requiem"
-                );
-                TryMapMusic(
-                    MusicLoader.GetMusicSlot(musicMod, "Assets/Music/rePrologue"),
-                    "LostRequiem",
-                    "Ludicin - Lost Requiem"
-                );*/
             }
         }
 	}
