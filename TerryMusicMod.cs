@@ -33,7 +33,7 @@ namespace knishfargomusic
         }
 
         // literally the worst bit of code ever written for a tmod
-        public void overrideMutantTheme_GodIWantToDie()
+        public void OverrideMutantTheme_GodIWantToDie()
         {
             if (!isFullyLoaded) return;
 
@@ -74,7 +74,7 @@ namespace knishfargomusic
             if (MusicConfig.Instance.OverrideModdedMusicBoxes && ModLoader.TryGetMod("FargowiltasMusic", out Mod musicMod))
             {
                 isFullyLoaded = true;
-                overrideMutantTheme_GodIWantToDie();
+                OverrideMutantTheme_GodIWantToDie();
 
                 TryMapMusic(
                     MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Baron"),

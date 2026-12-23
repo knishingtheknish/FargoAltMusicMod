@@ -15,7 +15,7 @@ namespace knishfargomusic
         {
             if (knishfargomusic.Instance != null)
             {
-                knishfargomusic.Instance.overrideMutantTheme_GodIWantToDie();
+                knishfargomusic.Instance.OverrideMutantTheme_GodIWantToDie();
             }
             base.OnChanged();
         }
