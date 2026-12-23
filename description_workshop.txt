@@ -4,5 +4,8 @@ Consists of mainly Sakuzyo.
 
 is copyright free (hopefully)
 
+Version 1.0.2 Patch Notes:
+- idk fill it out
+
 git: https://github.com/knishingtheknish/FargoAltMusicMod
 forked from: https://github.com/terrynmuse/FargoAltMusicMod
