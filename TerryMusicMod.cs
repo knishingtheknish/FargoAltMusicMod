@@ -141,32 +141,32 @@ namespace knishfargomusic
                 TryMapMusic(
                     MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Gigachad"),
                     "Labyrinthox",
-                    "stub"
+                    "stub 1"
                 );
                 TryMapMusic(
                     MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Stigma"),
                     "Labyrinthox",
-                    "stub"
+                    "stub 2"
                 );
                 TryMapMusic(
                     MusicLoader.GetMusicSlot(musicMod, "Assets/Music/Nein"),
                     "Labyrinthox",
-                    "stub"
+                    "stub 3"
                 );
                 TryMapMusic(
                     MusicLoader.GetMusicSlot(musicMod, "Assets/Music/LexusCyanixs"),
                     "Labyrinthox",
-                    "stub"
+                    "stub 4"
                 );
                 TryMapMusic(
                     MusicLoader.GetMusicSlot(musicMod, "Assets/Music/TomMorello"),
                     "Labyrinthox",
-                    "stub"
+                    "stub 5"
                 );
                 TryMapMusic(
                     MusicLoader.GetMusicSlot(musicMod, "Assets/Music/SquirrelWorkshop"),
                     "Labyrinthox",
-                    "stub"
+                    "stub 6"
                 );
             }
         }
