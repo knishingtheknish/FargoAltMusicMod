@@ -133,8 +133,8 @@ namespace knishfargomusic
                 );
                 TryMapMusic(
                     MusicLoader.GetMusicSlot(musicMod, "Assets/Music/CursedCoffin"),
-                    "Labyrinthox",
-                    "Paradigm: Reboot - LABYRINTHOX"
+                    "TheQueensHeart",
+                    "Sakuzyo - The Queen's Heart"
                 );
                 // stubs
                 // TODO: find where they are used in the Mod
